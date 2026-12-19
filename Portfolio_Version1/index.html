@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarunchandra Yadav | Computer Engineering Student &amp; Aspiring Backend Developer</title>
+  <meta name="description" content="Portfolio of Tarunchandra Yadav, a second-year Computer Engineering student and aspiring backend developer skilled in Java, Spring Boot, PostgreSQL and Python.">
+  <meta name="author" content="Tarunchandra Yadav">
+  <meta name="theme-color" content="#f3f0e8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1310" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tarunchandra Yadav | Computer Engineering Student &amp; Aspiring Backend Developer">
+  <meta property="og:description" content="Second-year Computer Engineering student interested in backend development, software engineering and building practical technology solutions.">
+  <meta property="og:locale" content="en_IN">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='17' fill='%2310221b'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23c9f26b'%3ETY%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem("portfolio-theme");
+        var preferredTheme = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", savedTheme || preferredTheme);
+      } catch (error) {
+        /* Light theme remains the safe default. */
+      }
+    }());
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Tarunchandra Yadav",
+    "jobTitle": "Computer Engineering Student | Aspiring Backend Developer",
+    "email": "mailto:22tarunyadav@gmail.com",
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "MAEER's MIT, Thane"
+    },
+    "knowsAbout": ["Java", "Python", "SQL", "PostgreSQL", "Spring Boot", "HTML", "CSS", "JavaScript", "Git", "GitHub"],
+    "sameAs": [
+      "https://github.com/tarunchandrayadav",
+      "https://www.linkedin.com/in/tarunchandra-yadav-97a038407/"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Tarunchandra Yadav, back to top">
+        <span class="brand-mark" aria-hidden="true">TY</span>
+        <span class="brand-name">Tarun <em>Yadav</em></span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#certifications">Certifications</a>
+        <a class="nav-link" href="#achievements">Achievements</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M20.5 14.1A8.5 8.5 0 0 1 9.9 3.5a8.5 8.5 0 1 0 10.6 10.6Z"/>
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/>
+          </svg>
+        </button>
+
+        <a class="btn btn-primary btn-sm header-cta" href="#contact">
+          <span>Let's talk</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+            <path d="M7 17 17 7M8 7h9v9"/>
+          </svg>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primaryNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow hero-eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Hello, I'm
+            </p>
+
+            <h1 class="hero-title" id="hero-title">
+              <span class="hero-name">Tarunchandra</span>
+              <span class="hero-surname">
+                Yadav
+                <span class="hero-star" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" focusable="false">
+                    <path d="M12 1.5c.7 5.4 5.1 9.8 10.5 10.5-5.4.7-9.8 5.1-10.5 10.5C11.3 17.1 6.9 12.7 1.5 12 6.9 11.3 11.3 6.9 12 1.5Z"/>
+                  </svg>
+                </span>
+              </span>
+            </h1>
+
+            <p class="hero-role">
+              <span>Computer Engineering Student</span>
+              <span class="role-divider" aria-hidden="true">|</span>
+              <span>Aspiring Backend Developer</span>
+            </p>
+
+            <p class="hero-intro">
+              I am a second-year Computer Engineering student interested in backend development, software engineering and building practical technology solutions.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects">
+                <span>Explore my work</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M5 12h14m-6-6 6 6-6 6"/>
+                </svg>
+              </a>
+              <a class="btn btn-ghost" href="#contact">
+                <span>Get in touch</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M7 17 17 7M8 7h9v9"/>
+                </svg>
+              </a>
+            </div>
+
+            <ul class="social-row" aria-label="Social links">
+              <li>
+                <a class="social-link" href="https://github.com/tarunchandrayadav" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18.92-.26 1.9-.38 2.88-.39.98.01 1.96.13 2.88.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="https://www.linkedin.com/in/tarunchandra-yadav-97a038407/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                    <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/>
+                  </svg>
+                  <span>LinkedIn</span>
+                </a>
+              </li>
+              <li>
+                <a class="social-link" href="mailto:22tarunyadav@gmail.com" aria-label="Send an email to 22tarunyadav@gmail.com">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <rect x="3" y="5" width="18" height="14" rx="2"/>
+                    <path d="m3.5 7 8.5 6 8.5-6"/>
+                  </svg>
+                  <span>Email</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual" aria-hidden="true">
+            <span class="visual-glow"></span>
+            <span class="visual-dots"></span>
+
+            <div class="terminal">
+              <div class="terminal-bar">
+                <span class="terminal-dots"><i></i><i></i><i></i></span>
+                <span class="terminal-title">tarun@portfolio: ~</span>
+                <span class="terminal-status"><i></i>online</span>
+              </div>
+              <div class="terminal-body">
+                <p class="t-line"><span class="t-prompt">$</span><span class="t-cmd">whoami</span></p>
+                <p class="t-output t-output-name">Tarunchandra Yadav</p>
+
+                <p class="t-line"><span class="t-prompt">$</span><span class="t-cmd">cat focus.txt</span></p>
+                <p class="t-output t-output-focus"><span id="typedText">backend development</span><span class="t-caret"></span></p>
+
+                <p class="t-line"><span class="t-prompt">$</span><span class="t-cmd">echo $CURRENT_STACK</span></p>
+                <p class="t-output t-output-stack"><span>Java</span><span>Spring Boot</span><span>PostgreSQL</span></p>
+
+                <p class="t-line t-line-last"><span class="t-prompt">$</span><span class="t-caret"></span></p>
+              </div>
+            </div>
+
+            <span class="float-chip float-chip--java"><span class="float-chip-dot"></span>Java</span>
+            <span class="float-chip float-chip--spring"><span class="float-chip-dot"></span>Spring Boot</span>
+            <span class="float-chip float-chip--postgres"><span class="float-chip-dot"></span>PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="hero-stats-wrap reveal">
+          <dl class="hero-stats" aria-label="Portfolio at a glance">
+            <div class="stat">
+              <dt>Year of study</dt>
+              <dd>2<small>nd</small></dd>
+            </div>
+            <div class="stat">
+              <dt>Featured projects</dt>
+              <dd>03</dd>
+            </div>
+            <div class="stat">
+              <dt>Certifications</dt>
+              <dd>07</dd>
+            </div>
+            <div class="stat">
+              <dt>Technical skills</dt>
+              <dd>10</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <div class="section-head-main">
+            <p class="section-kicker"><span class="kicker-num">01</span><span>About me</span></p>
+            <h2 class="section-title" id="about-title">About <em>me.</em></h2>
+          </div>
+          <p class="section-note">A second-year Computer Engineering student who enjoys turning curiosity into practical skills.</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-main reveal">
+            <p class="about-lead">
+              I enjoy learning new technologies, developing practical applications and exploring software engineering. My interests include backend development, databases, problem-solving and building scalable applications.
+            </p>
+
+            <div class="focus-grid">
+              <article class="focus-item">
+                <span class="focus-num" aria-hidden="true">01</span>
+                <div>
+                  <h3>Backend Development</h3>
+                  <p>Building the server-side logic that powers practical applications.</p>
+                </div>
+              </article>
+              <article class="focus-item">
+                <span class="focus-num" aria-hidden="true">02</span>
+                <div>
+                  <h3>Databases</h3>
+                  <p>Working with structured data, from SQL queries to PostgreSQL.</p>
+                </div>
+              </article>
+              <article class="focus-item">
+                <span class="focus-num" aria-hidden="true">03</span>
+                <div>
+                  <h3>Problem-Solving</h3>
+                  <p>Approaching challenges with a practical, solution-first mindset.</p>
+                </div>
+              </article>
+              <article class="focus-item">
+                <span class="focus-num" aria-hidden="true">04</span>
+                <div>
+                  <h3>Scalable Applications</h3>
+                  <p>Exploring how software can grow reliably as needs increase.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <aside class="about-card reveal" style="--reveal-delay: 120ms;" aria-label="Currently">
+            <div class="about-card-top">
+              <span class="mini-label">Currently</span>
+              <span class="about-card-dot" aria-hidden="true"></span>
+            </div>
+
+            <div class="about-edu">
+              <span class="about-edu-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="m2 9 10-5 10 5-10 5L2 9Z"/>
+                  <path d="M6 11.5V16c0 1.6 2.7 3 6 3s6-1.4 6-3v-4.5"/>
+                  <path d="M22 9v6"/>
+                </svg>
+              </span>
+              <div>
+                <p class="about-edu-degree">B.E. - Computer Engineering</p>
+                <p class="about-edu-school">MAEER's MIT, Thane</p>
+                <p class="about-edu-year">2025 - Present</p>
+              </div>
+            </div>
+
+            <div class="about-card-divider"></div>
+
+            <p class="mini-label">What I enjoy</p>
+            <ul class="check-list">
+              <li>Learning new technologies</li>
+              <li>Developing practical applications</li>
+              <li>Exploring software engineering</li>
+            </ul>
+
+            <a class="text-link" href="#contact">
+              <span>Let's connect</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== EDUCATION ============================== -->
+    <section class="section section--education" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <div class="section-head-main">
+            <p class="section-kicker"><span class="kicker-num">02</span><span>Education</span></p>
+            <h2 class="section-title" id="education-title">Academic <em>foundation.</em></h2>
+          </div>
+          <p class="section-note">Where my formal computer engineering journey is taking shape.</p>
+        </header>
+
+        <article class="education-card reveal">
+          <div class="edu-side">
+            <span class="edu-side-label">Degree</span>
+            <span class="edu-big" aria-hidden="true">B.E.</span>
+            <div class="edu-side-bottom">
+              <span class="edu-period">2025 - Present</span>
+              <span class="edu-side-text">Computer Engineering</span>
+            </div>
+          </div>
+
+          <div class="edu-main">
+            <p class="mini-label">Undergraduate Degree</p>
+            <h3 class="edu-degree">B.E. - Computer Engineering</h3>
+            <p class="edu-institution">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6M9 11h.01M15 11h.01"/>
+              </svg>
+              <span>MAEER's MIT, Thane</span>
+            </p>
+            <p class="edu-details">Second-year Computer Engineering student.</p>
+            <ul class="edu-tags" aria-label="Education highlights">
+              <li>Second Year</li>
+              <li>Computer Engineering</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== SKILLS ============================== -->
+    <section class="section section--band" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <div class="section-head-main">
+            <p class="section-kicker"><span class="kicker-num">03</span><span>Technical skills</span></p>
+            <h2 class="section-title" id="skills-title">My technical <em>toolkit.</em></h2>
+          </div>
+          <p class="section-note">The languages, frameworks and tools I use to bring ideas to life.</p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal" data-spotlight>
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="m8 9-3 3 3 3m8-6 3 3-3 3M14 5l-4 14"/>
+                </svg>
+              </span>
+              <span class="skill-index" aria-hidden="true">01</span>
+            </div>
+            <h3 class="skill-title">Languages</h3>
+            <p class="skill-desc">The languages I use to build applications and solve problems.</p>
+            <ul class="skill-tags" aria-label="Languages">
+              <li>Java</li>
+              <li>Python</li>
+              <li>SQL</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-spotlight style="--reveal-delay: 80ms;">
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <rect x="3" y="4" width="18" height="7" rx="2"/>
+                  <rect x="3" y="13" width="18" height="7" rx="2"/>
+                  <path d="M7 7.5h.01M7 16.5h.01M11 7.5h6M11 16.5h6"/>
+                </svg>
+              </span>
+              <span class="skill-index" aria-hidden="true">02</span>
+            </div>
+            <h3 class="skill-title">Backend &amp; Data</h3>
+            <p class="skill-desc">Core technologies for server-side logic and data management.</p>
+            <ul class="skill-tags" aria-label="Backend and data skills">
+              <li>Spring Boot</li>
+              <li>PostgreSQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-spotlight style="--reveal-delay: 160ms;">
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <path d="M3 9h18M9 9v11"/>
+                </svg>
+              </span>
+              <span class="skill-index" aria-hidden="true">03</span>
+            </div>
+            <h3 class="skill-title">Web Foundations</h3>
+            <p class="skill-desc">The essentials for structuring and styling web pages.</p>
+            <ul class="skill-tags" aria-label="Web skills">
+              <li>HTML</li>
+              <li>CSS</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal" data-spotlight style="--reveal-delay: 240ms;">
+            <div class="skill-card-top">
+              <span class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <circle cx="6" cy="5" r="2.2"/>
+                  <circle cx="6" cy="19" r="2.2"/>
+                  <circle cx="18" cy="8" r="2.2"/>
+                  <path d="M6 7.2v9.6M18 10.2c0 4.2-7 2.2-12 6.5"/>
+                </svg>
+              </span>
+              <span class="skill-index" aria-hidden="true">04</span>
+            </div>
+            <h3 class="skill-title">Tools &amp; Workflow</h3>
+            <p class="skill-desc">Everyday tools for version control and collaboration.</p>
+            <ul class="skill-tags" aria-label="Tools">
+              <li>Git</li>
+              <li>GitHub</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== PROJECTS ============================== -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <div class="section-head-main">
+            <p class="section-kicker"><span class="kicker-num">04</span><span>Projects</span></p>
+            <h2 class="section-title" id="projects-title">Selected <em>work.</em></h2>
+          </div>
+          <p class="section-note">A snapshot of what I've been learning and building.</p>
+        </header>
+
+        <div class="projects-grid">
+          <article class="project-card project-card--featured reveal" data-spotlight>
+            <div class="project-visual project-visual--shelf" aria-hidden="true">
+              <span class="visual-orb visual-orb--one"></span>
+              <span class="visual-orb visual-orb--two"></span>
+
+              <div class="shelf-window">
+                <div class="shelf-top">
+                  <span class="shelf-brand"><span class="shelf-logo">S</span>ShelfSense</span>
+                  <span class="shelf-tag">B2B Marketplace</span>
+                </div>
+                <div class="shelf-body">
+                  <div class="shelf-side">
+                    <span class="shelf-side-item is-active"></span>
+                    <span class="shelf-side-item"></span>
+                    <span class="shelf-side-item"></span>
+                    <span class="shelf-side-item"></span>
+                  </div>
+                  <div class="shelf-main">
+                    <div class="shelf-heading">
+                      <div>
+                        <span class="shelf-eyebrow">Workspace</span>
+                        <span class="shelf-title">Inventory overview</span>
+                      </div>
+                      <span class="shelf-avatar"></span>
+                    </div>
+                    <div class="shelf-cards">
+                      <div class="shelf-mini shelf-mini--lime">
+                        <span class="shelf-mini-label">Products</span>
+                        <span class="shelf-mini-art"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                      </div>
+                      <div class="shelf-mini">
+                        <span class="shelf-mini-label">Inventory</span>
+                        <span class="shelf-mini-art"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                      </div>
+                    </div>
+                    <div class="shelf-table">
+                      <div class="shelf-row">
+                        <span class="shelf-thumb"></span>
+                        <span class="shelf-lines"><i></i><i></i></span>
+                        <span class="shelf-pill"></span>
+                      </div>
+                      <div class="shelf-row">
+                        <span class="shelf-thumb"></span>
+                        <span class="shelf-lines"><i></i><i></i></span>
+                        <span class="shelf-pill"></span>
+                      </div>
+                      <div class="shelf-row">
+                        <span class="shelf-thumb"></span>
+                        <span class="shelf-lines"><i></i><i></i></span>
+                        <span class="shelf-pill"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-number">01</span>
+                <span class="project-badge">Featured Project</span>
+              </div>
+              <h3 class="project-title">ShelfSense</h3>
+              <p class="project-desc">A B2B marketplace and inventory management platform designed to manage business products and inventory.</p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>PostgreSQL</li>
+              </ul>
+              <a class="project-link" href="https://github.com/tarunchandrayadav/ShelfSense" target="_blank" rel="noopener noreferrer" aria-label="View ShelfSense on GitHub (opens in new tab)">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18.92-.26 1.9-.38 2.88-.39.98.01 1.96.13 2.88.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M7 17 17 7M8 7h9v9"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-spotlight style="--reveal-delay: 100ms;">
+            <div class="project-visual project-visual--fruit" aria-hidden="true">
+              <span class="fruit-shape fruit-shape--one"></span>
+              <span class="fruit-shape fruit-shape--two"></span>
+              <span class="fruit-shape fruit-shape--three"></span>
+
+              <div class="fruit-terminal">
+                <div class="fruit-bar">
+                  <span class="dots"><i></i><i></i><i></i></span>
+                  <span>fruit_management.py</span>
+                </div>
+                <div class="fruit-body">
+                  <p class="fruit-line"><span class="fruit-prompt">$</span> python fruit_management.py</p>
+                  <p class="fruit-title">Fruit Management System</p>
+                  <div class="fruit-menu">
+                    <span><i>01</i> Add fruit</span>
+                    <span><i>02</i> View fruits</span>
+                    <span><i>03</i> Sell fruit</span>
+                    <span><i>04</i> Restock</span>
+                    <span><i>05</i> Search</span>
+                  </div>
+                  <p class="fruit-line"><span class="fruit-prompt">&gt;</span><span class="fruit-cursor"></span></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-number">02</span>
+                <span class="project-badge">Python Application</span>
+              </div>
+              <h3 class="project-title">Fruit Management System</h3>
+              <p class="project-desc">A Python-based inventory management application supporting adding, viewing, selling, restocking and searching fruits.</p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Python</li>
+              </ul>
+              <a class="project-link" href="https://github.com/tarunchandrayadav/fruit-management-system" target="_blank" rel="noopener noreferrer" aria-label="View Fruit Management System on GitHub (opens in new tab)">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18.92-.26 1.9-.38 2.88-.39.98.01 1.96.13 2.88.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M7 17 17 7M8 7h9v9"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-spotlight style="--reveal-delay: 180ms;">
+            <div class="project-visual project-visual--kernel" aria-hidden="true">
+              <div class="kernel-window">
+                <div class="kernel-bar">
+                  <span class="dots"><i></i><i></i><i></i></span>
+                  <span>MIT Tech Kernel</span>
+                </div>
+                <div class="kernel-body">
+                  <div class="kernel-nav">
+                    <span class="kernel-mark">TK</span>
+                    <span class="kernel-nav-lines"><i></i><i></i><i></i></span>
+                  </div>
+                  <div class="kernel-hero">
+                    <div class="kernel-hero-copy">
+                      <span class="kernel-tag">Technical Community</span>
+                      <span class="kernel-title">MIT Tech<br>Kernel</span>
+                      <span class="kernel-btn"></span>
+                    </div>
+                    <div class="kernel-network">
+                      <svg viewBox="0 0 160 120" fill="none" focusable="false">
+                        <g stroke="#c9f26b" stroke-opacity=".38" stroke-width="1">
+                          <path d="M80 60 30 28M80 60l48-32M80 60 28 94M80 60l52 30M30 28h96M128 28v30M60 104l20-44"/>
+                        </g>
+                        <circle cx="80" cy="60" r="15" fill="#c9f26b" fill-opacity=".12"/>
+                        <circle cx="80" cy="60" r="8" fill="#c9f26b"/>
+                        <circle cx="30" cy="28" r="5" fill="#f5f2e9"/>
+                        <circle cx="128" cy="28" r="4" fill="#f5f2e9"/>
+                        <circle cx="28" cy="94" r="4" fill="#f5f2e9"/>
+                        <circle cx="132" cy="90" r="5" fill="#f5f2e9"/>
+                        <circle cx="60" cy="104" r="3.5" fill="#f0a068"/>
+                      </svg>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-number">03</span>
+                <span class="project-badge">Web Project</span>
+              </div>
+              <h3 class="project-title">MIT Tech Kernel Website</h3>
+              <p class="project-desc">A college technical community website project involving backend development and database management.</p>
+              <ul class="tech-list" aria-label="Technologies used">
+                <li>Java</li>
+                <li>PostgreSQL</li>
+                <li>Database Management</li>
+              </ul>
+              <a class="project-link" href="https://github.com/tarunchandrayadav" target="_blank" rel="noopener noreferrer" aria-label="View Tarunchandra Yadav's GitHub profile for the MIT Tech Kernel Website project (opens in new tab)">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18.92-.26 1.9-.38 2.88-.39.98.01 1.96.13 2.88.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                </svg>
+                <span>View on GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M7 17 17 7M8 7h9v9"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CERTIFICATIONS ============================== -->
+    <section class="section section--band" id="certifications" aria-labelledby="certifications-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <div class="section-head-main">
+            <p class="section-kicker"><span class="kicker-num">05</span><span>Certifications</span></p>
+            <h2 class="section-title" id="certifications-title">Certified <em>learning.</em></h2>
+          </div>
+          <p class="section-note">A snapshot of my ongoing learning — every certificate is one click away.</p>
+        </header>
+
+        <div class="certs-grid">
+          <aside class="cert-summary reveal" data-spotlight aria-label="Certification summary">
+            <div class="cert-summary-top">
+              <span class="mini-label">Learning log</span>
+              <span class="cert-summary-star" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" focusable="false">
+                  <path d="M12 1.5c.7 5.4 5.1 9.8 10.5 10.5-5.4.7-9.8 5.1-10.5 10.5C11.3 17.1 6.9 12.7 1.5 12 6.9 11.3 11.3 6.9 12 1.5Z"/>
+                </svg>
+              </span>
+            </div>
+            <p class="cert-summary-count">07</p>
+            <p class="cert-summary-text">certificates earned from IBM SkillsBuild, Forage, Google and IA.</p>
+            <span class="cert-summary-rule" aria-hidden="true"></span>
+            <p class="cert-summary-note">A growing record of continuous learning.</p>
+          </aside>
+
+          <article class="cert-card cert-card--ibm reveal" data-spotlight style="--reveal-delay: 60ms;">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <circle cx="12" cy="8.5" r="5"/>
+                  <path d="m8.5 12.8-1.3 7.7 4.8-2.8 4.8 2.8-1.3-7.7"/>
+                </svg>
+              </span>
+              <span class="cert-index" aria-hidden="true">01 <span>/ 07</span></span>
+            </div>
+            <h3 class="cert-title">IBM SkillsBuild - Troubleshooting</h3>
+            <a class="cert-link" href="https://drive.google.com/file/d/16tW4pgmjg7B3XPjvTc-fWQtBSAIWRZ0m/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild - Troubleshooting certificate (opens in new tab)">
+              <span>View Certificate</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M7 17 17 7M8 7h9v9"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="cert-card cert-card--ibm reveal" data-spotlight style="--reveal-delay: 120ms;">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <circle cx="12" cy="8.5" r="5"/>
+                  <path d="m8.5 12.8-1.3 7.7 4.8-2.8 4.8 2.8-1.3-7.7"/>
+                </svg>
+              </span>
+              <span class="cert-index" aria-hidden="true">02 <span>/ 07</span></span>
+            </div>
+            <h3 class="cert-title">IBM SkillsBuild - Getting Started with AI</h3>
+            <a class="cert-link" href="https://drive.google.com/file/d/1sh-V1-lgFD-WKy3bmnvVCWgx9jwjhfBF/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View IBM SkillsBuild - Getting Started with AI certificate (opens in new tab)">
+              <span>View Certificate</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M7 17 17 7M8 7h9v9"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="cert-card cert-card--forage reveal" data-spotlight style="--reveal-delay: 180ms;">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <circle cx="12" cy="8.5" r="5"/>
+                  <path d="m8.5 12.8-1.3 7.7 4.8-2.8 4.8 2.8-1.3-7.7"/>
+                </svg>
+              </span>
+              <span class="cert-index" aria-hidden="true">03 <span>/ 07</span></span>
+            </div>
+            <h3 class="cert-title">Forage - Cybersecurity</h3>
+            <a class="cert-link" href="https://drive.google.com/file/d/1AzW7cnMhdMG4jBdDGFBtk_37UFO9m7gQ/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View Forage - Cybersecurity certificate (opens in new tab)">
+              <span>View Certificate</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M7 17 17 7M8 7h9v9"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="cert-card cert-card--google reveal" data-spotlight style="--reveal-delay: 60ms;">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <circle cx="12" cy="8.5" r="5"/>
+                  <path d="m8.5 12.8-1.3 7.7 4.8-2.8 4.8 2.8-1.3-7.7"/>
+                </svg>
+              </span>
+              <span class="cert-index" aria-hidden="true">04 <span>/ 07</span></span>
+            </div>
+            <h3 class="cert-title">Google Student Ambassador - Semester 1</h3>
+            <a class="cert-link" href="https://drive.google.com/file/d/1hIMPWKOyl2vi-lHuP6iJqhhD1RvcaEXA/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View Google Student Ambassador - Semester 1 certificate (opens in new tab)">
+              <span>View Certificate</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M7 17 17 7M8 7h9v9"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="cert-card cert-card--ia reveal" data-spotlight style="--reveal-delay: 120ms;">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <circle cx="12" cy="8.5" r="5"/>
+                  <path d="m8.5 12.8-1.3 7.7 4.8-2.8 4.8 2.8-1.3-7.7"/>
+                </svg>
+              </span>
+              <span class="cert-index" aria-hidden="true">05 <span>/ 07</span></span>
+            </div>
+            <h3 class="cert-title">IA - Advanced Level Certificate</h3>
+            <a class="cert-link" href="https://drive.google.com/file/d/1noZYv9ksUN20aNlYPKo8Uwb-kAD28DtC/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View IA - Advanced Level Certificate (opens in new tab)">
+              <span>View Certificate</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M7 17 17 7M8 7h9v9"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="cert-card cert-card--ia reveal" data-spotlight style="--reveal-delay: 180ms;">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <circle cx="12" cy="8.5" r="5"/>
+                  <path d="m8.5 12.8-1.3 7.7 4.8-2.8 4.8 2.8-1.3-7.7"/>
+                </svg>
+              </span>
+              <span class="cert-index" aria-hidden="true">06 <span>/ 07</span></span>
+            </div>
+            <h3 class="cert-title">IA - Foundational Level Certificate</h3>
+            <a class="cert-link" href="https://drive.google.com/file/d/1BHoo1zBneLr8bc1GMrLaxmd7O-SZNY7W/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View IA - Foundational Level Certificate (opens in new tab)">
+              <span>View Certificate</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M7 17 17 7M8 7h9v9"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="cert-card cert-card--ia reveal" data-spotlight style="--reveal-delay: 240ms;">
+            <div class="cert-top">
+              <span class="cert-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <circle cx="12" cy="8.5" r="5"/>
+                  <path d="m8.5 12.8-1.3 7.7 4.8-2.8 4.8 2.8-1.3-7.7"/>
+                </svg>
+              </span>
+              <span class="cert-index" aria-hidden="true">07 <span>/ 07</span></span>
+            </div>
+            <h3 class="cert-title">IA - Re-Skilling Level Certificate</h3>
+            <a class="cert-link" href="https://drive.google.com/file/d/1p4-HxLAvOwV6U5FAx23yuwiubMsDD6oU/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="View IA - Re-Skilling Level Certificate (opens in new tab)">
+              <span>View Certificate</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <path d="M7 17 17 7M8 7h9v9"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== ACHIEVEMENTS ============================== -->
+    <section class="section" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <div class="achievements-panel reveal">
+          <div class="ach-head">
+            <div class="ach-head-main">
+              <p class="section-kicker section-kicker--light"><span class="kicker-num">06</span><span>Achievements</span></p>
+              <h2 class="section-title section-title--light" id="achievements-title">Leadership &amp; <em>achievements.</em></h2>
+            </div>
+            <p class="ach-note">A snapshot of the leadership roles and recognitions I've had the opportunity to hold.</p>
+          </div>
+
+          <ol class="achievements-list">
+            <li class="achievement-card">
+              <span class="achievement-num" aria-hidden="true">01</span>
+              <span class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M12 2.5c.6 4.7 4.3 8.4 9 9-4.7.6-8.4 4.3-9 9-.6-4.7-4.3-8.4-9-9 4.7-.6 8.4-4.3 9-9Z"/>
+                </svg>
+              </span>
+              <h3 class="achievement-title">Google Student Ambassador</h3>
+            </li>
+            <li class="achievement-card">
+              <span class="achievement-num" aria-hidden="true">02</span>
+              <span class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </span>
+              <h3 class="achievement-title">MIT Tech Kernel Committee Member</h3>
+            </li>
+            <li class="achievement-card">
+              <span class="achievement-num" aria-hidden="true">03</span>
+              <span class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M5 21V4m0 0c4-3 8 3 14 0v10c-6 3-10-3-14 0"/>
+                </svg>
+              </span>
+              <h3 class="achievement-title">Class Representative</h3>
+            </li>
+            <li class="achievement-card">
+              <span class="achievement-num" aria-hidden="true">04</span>
+              <span class="achievement-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M8 21h8m-4-4v4M7 4h10v5a5 5 0 0 1-10 0V4ZM7 6H4v2a3 3 0 0 0 3 3m10-5h3v2a3 3 0 0 1-3 3"/>
+                </svg>
+              </span>
+              <h3 class="achievement-title">SportsRepresentative</h3>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-head">
+            <p class="section-kicker section-kicker--dark"><span class="kicker-num">07</span><span>Contact</span></p>
+            <h2 class="section-title contact-title" id="contact-title">Let's build something <em>practical.</em></h2>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-copy">
+              <p>Interested in collaborating? Get in touch.</p>
+
+              <div class="contact-email-row">
+                <a class="contact-email" href="mailto:22tarunyadav@gmail.com">
+                  <span>22tarunyadav@gmail.com</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="M7 17 17 7M8 7h9v9"/>
+                  </svg>
+                </a>
+
+                <button class="copy-btn" id="copyEmail" type="button" data-email="22tarunyadav@gmail.com" aria-label="Copy email address">
+                  <svg class="copy-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <rect x="8" y="8" width="12" height="12" rx="2"/>
+                    <path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>
+                  </svg>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <path d="m5 12 4.5 4.5L19 7"/>
+                  </svg>
+                  <span id="copyLabel">Copy</span>
+                </button>
+              </div>
+              <span class="copy-status" id="copyStatus" role="status" aria-live="polite"></span>
+            </div>
+
+            <div class="contact-links">
+              <a class="contact-card" href="https://github.com/tarunchandrayadav" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile, tarunchandrayadav (opens in new tab)">
+                <span class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" focusable="false">
+                    <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.69-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18.92-.26 1.9-.38 2.88-.39.98.01 1.96.13 2.88.39 2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.43-2.69 5.41-5.25 5.69.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+                  </svg>
+                </span>
+                <span class="contact-card-text">
+                  <small>GitHub</small>
+                  <strong>tarunchandrayadav</strong>
+                </span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M7 17 17 7M8 7h9v9"/>
+                </svg>
+              </a>
+
+              <a class="contact-card" href="https://www.linkedin.com/in/tarunchandra-yadav-97a038407/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile, Tarunchandra Yadav (opens in new tab)">
+                <span class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor" focusable="false">
+                    <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.55V9h3.57v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0Z"/>
+                  </svg>
+                </span>
+                <span class="contact-card-text">
+                  <small>LinkedIn</small>
+                  <strong>Tarunchandra Yadav</strong>
+                </span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M7 17 17 7M8 7h9v9"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand brand--footer" href="#home" aria-label="Tarunchandra Yadav, back to top">
+        <span class="brand-mark" aria-hidden="true">TY</span>
+        <span class="brand-name">Tarun <em>Yadav</em></span>
+      </a>
+
+      <p class="footer-note">&copy; <span id="year">2026</span> Tarunchandra Yadav. All rights reserved.</p>
+
+      <a class="back-to-top" href="#home">
+        <span>Back to top</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M12 19V5m-6 6 6-6 6 6"/>
+        </svg>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
